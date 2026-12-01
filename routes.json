@@ -8,6 +8,10 @@
     "file": "index.html"
   },
   {
+    "path": "/login/mother",
+    "file": "index.html"
+  },
+  {
     "path": "/sales/customers",
     "file": "index.html"
   },
