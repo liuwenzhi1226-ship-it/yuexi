@@ -8,11 +8,19 @@
     "file": "index.html"
   },
   {
+    "path": "/login/staff",
+    "file": "index.html"
+  },
+  {
     "path": "/login/mother",
     "file": "index.html"
   },
   {
-    "path": "/sales/customers",
+    "path": "/role-select",
+    "file": "index.html"
+  },
+  {
+    "path": "/setup",
     "file": "index.html"
   },
   {
@@ -28,7 +36,7 @@
     "file": "index.html"
   },
   {
-    "path": "/sales/signed",
+    "path": "/supervisor/sales/:metric",
     "file": "index.html"
   },
   {
@@ -48,7 +56,19 @@
     "file": "index.html"
   },
   {
+    "path": "/sales/customers",
+    "file": "index.html"
+  },
+  {
     "path": "/sales/customers/:id",
+    "file": "index.html"
+  },
+  {
+    "path": "/sales/signed",
+    "file": "index.html"
+  },
+  {
+    "path": "/sales/rooms",
     "file": "index.html"
   },
   {
