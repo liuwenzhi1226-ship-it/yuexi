@@ -1,224 +1,278 @@
 [
   {
-    "path": "/"
+    "path": "/",
+    "file": "index.html"
   },
   {
-    "path": "/login"
+    "path": "/login",
+    "file": "index.html"
   },
   {
-    "path": "/login/staff"
+    "path": "/sales/customers",
+    "file": "index.html"
   },
   {
-    "path": "/login/mother"
+    "path": "/kitchen/menu",
+    "file": "index.html"
   },
   {
-    "path": "/role-select"
+    "path": "/kitchen/special",
+    "file": "index.html"
   },
   {
-    "path": "/setup"
+    "path": "/supervisor/reviews",
+    "file": "index.html"
   },
   {
-    "path": "/sales"
+    "path": "/sales/signed",
+    "file": "index.html"
   },
   {
-    "path": "/sales/customers"
+    "path": "/nursery/babies",
+    "file": "index.html"
   },
   {
-    "path": "/sales/customers/:id"
+    "path": "/nursery/daily-care",
+    "file": "index.html"
   },
   {
-    "path": "/sales/signed"
+    "path": "/dashboard",
+    "file": "index.html"
   },
   {
-    "path": "/sales/rooms"
+    "path": "/sales",
+    "file": "index.html"
   },
   {
-    "path": "/nursery"
+    "path": "/sales/customers/:id",
+    "file": "index.html"
   },
   {
-    "path": "/nursery/tasks"
+    "path": "/manager",
+    "file": "index.html"
   },
   {
-    "path": "/nursery/my-babies"
+    "path": "/manager/customers",
+    "file": "index.html"
   },
   {
-    "path": "/nursery/babies"
+    "path": "/manager/rooms",
+    "file": "index.html"
   },
   {
-    "path": "/nursery/my-moms"
+    "path": "/manager/packages",
+    "file": "index.html"
   },
   {
-    "path": "/nursery/history"
+    "path": "/manager/services",
+    "file": "index.html"
   },
   {
-    "path": "/nursery/daily-care"
+    "path": "/manager/finance",
+    "file": "index.html"
   },
   {
-    "path": "/nursery/feeding"
+    "path": "/manager/performance",
+    "file": "index.html"
   },
   {
-    "path": "/nursery/care-photos"
+    "path": "/manager/staff",
+    "file": "index.html"
   },
   {
-    "path": "/nursery/baby-daily"
+    "path": "/manager/sales",
+    "file": "index.html"
   },
   {
-    "path": "/nursery/mom-daily"
+    "path": "/manager/kitchen",
+    "file": "index.html"
   },
   {
-    "path": "/nurse"
+    "path": "/manager/backup",
+    "file": "index.html"
   },
   {
-    "path": "/nurse/admission"
+    "path": "/supervisor",
+    "file": "index.html"
   },
   {
-    "path": "/nurse/mom-assessment"
+    "path": "/supervisor/review",
+    "file": "index.html"
   },
   {
-    "path": "/nurse/baby-assessment"
+    "path": "/supervisor/abnormal",
+    "file": "index.html"
   },
   {
-    "path": "/nurse/rounds"
+    "path": "/supervisor/feedback",
+    "file": "index.html"
   },
   {
-    "path": "/nurse/rounds14"
+    "path": "/supervisor/stats",
+    "file": "index.html"
   },
   {
-    "path": "/nurse/family-meals"
+    "path": "/supervisor/sales",
+    "file": "index.html"
   },
   {
-    "path": "/nurse/disinfection"
+    "path": "/supervisor/history",
+    "file": "index.html"
   },
   {
-    "path": "/nurse/discharge"
+    "path": "/nursery",
+    "file": "index.html"
   },
   {
-    "path": "/nurse/history"
+    "path": "/nursery/my-babies",
+    "file": "index.html"
   },
   {
-    "path": "/postpartum"
+    "path": "/nursery/my-moms",
+    "file": "index.html"
   },
   {
-    "path": "/postpartum/appointments"
+    "path": "/nursery/feeding",
+    "file": "index.html"
   },
   {
-    "path": "/postpartum/questionnaire"
+    "path": "/nursery/tasks",
+    "file": "index.html"
   },
   {
-    "path": "/postpartum/rounds"
+    "path": "/nursery/baby-daily",
+    "file": "index.html"
   },
   {
-    "path": "/postpartum/projects"
+    "path": "/nursery/mom-daily",
+    "file": "index.html"
   },
   {
-    "path": "/postpartum/records"
+    "path": "/nursery/care-photos",
+    "file": "index.html"
   },
   {
-    "path": "/postpartum/history"
+    "path": "/nursery/history",
+    "file": "index.html"
   },
   {
-    "path": "/kitchen"
+    "path": "/nurse",
+    "file": "index.html"
   },
   {
-    "path": "/kitchen/menu-manage"
+    "path": "/nurse/disinfection",
+    "file": "index.html"
   },
   {
-    "path": "/kitchen/menu"
+    "path": "/nurse/family-meals",
+    "file": "index.html"
   },
   {
-    "path": "/kitchen/photo-upload"
+    "path": "/nurse/admission",
+    "file": "index.html"
   },
   {
-    "path": "/kitchen/special-diets"
+    "path": "/nurse/mom-assessment",
+    "file": "index.html"
   },
   {
-    "path": "/kitchen/special"
+    "path": "/nurse/baby-assessment",
+    "file": "index.html"
   },
   {
-    "path": "/kitchen/history"
+    "path": "/nurse/rounds",
+    "file": "index.html"
   },
   {
-    "path": "/supervisor"
+    "path": "/nurse/rounds14",
+    "file": "index.html"
   },
   {
-    "path": "/supervisor/review"
+    "path": "/nurse/discharge",
+    "file": "index.html"
   },
   {
-    "path": "/supervisor/reviews"
+    "path": "/nurse/history",
+    "file": "index.html"
   },
   {
-    "path": "/supervisor/abnormal"
+    "path": "/postpartum",
+    "file": "index.html"
   },
   {
-    "path": "/supervisor/feedback"
+    "path": "/postpartum/appointments",
+    "file": "index.html"
   },
   {
-    "path": "/supervisor/stats"
+    "path": "/postpartum/projects",
+    "file": "index.html"
   },
   {
-    "path": "/supervisor/history"
+    "path": "/postpartum/questionnaire",
+    "file": "index.html"
   },
   {
-    "path": "/supervisor/sales"
+    "path": "/postpartum/rounds",
+    "file": "index.html"
   },
   {
-    "path": "/supervisor/sales/:metric"
+    "path": "/postpartum/records",
+    "file": "index.html"
   },
   {
-    "path": "/mother"
+    "path": "/postpartum/history",
+    "file": "index.html"
   },
   {
-    "path": "/mother/records"
+    "path": "/kitchen",
+    "file": "index.html"
   },
   {
-    "path": "/mother/appointments"
+    "path": "/kitchen/menu-manage",
+    "file": "index.html"
   },
   {
-    "path": "/mother/postpartum"
+    "path": "/kitchen/photo-upload",
+    "file": "index.html"
   },
   {
-    "path": "/mother/meals"
+    "path": "/kitchen/special-diets",
+    "file": "index.html"
   },
   {
-    "path": "/mother/leave"
+    "path": "/kitchen/history",
+    "file": "index.html"
   },
   {
-    "path": "/mother/feedback"
+    "path": "/mother",
+    "file": "index.html"
   },
   {
-    "path": "/mother/history"
+    "path": "/mother/records",
+    "file": "index.html"
   },
   {
-    "path": "/manager"
+    "path": "/mother/appointments",
+    "file": "index.html"
   },
   {
-    "path": "/manager/customers"
+    "path": "/mother/postpartum",
+    "file": "index.html"
   },
   {
-    "path": "/manager/sales"
+    "path": "/mother/meals",
+    "file": "index.html"
   },
   {
-    "path": "/manager/finance"
+    "path": "/mother/leave",
+    "file": "index.html"
   },
   {
-    "path": "/manager/performance"
+    "path": "/mother/feedback",
+    "file": "index.html"
   },
   {
-    "path": "/manager/staff"
-  },
-  {
-    "path": "/manager/rooms"
-  },
-  {
-    "path": "/manager/services"
-  },
-  {
-    "path": "/manager/packages"
-  },
-  {
-    "path": "/manager/kitchen"
-  },
-  {
-    "path": "/manager/backup"
+    "path": "/mother/history",
+    "file": "index.html"
   }
 ]
